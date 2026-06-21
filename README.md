@@ -1,13 +1,14 @@
 # Hi there, I'm Senanur Durdu! 👋
 
-I'm a Third-Year Software Engineering Student passionate about software development, data structures, algorithms, and database-driven applications. I enjoy building structured, logic-driven software solutions using Java, Python, C, and MySQL.
+I'm a Third-Year Software Engineering Student passionate about software development, data structures, algorithms, database systems, and backend technologies. I enjoy building structured, logic-driven software solutions using Java, Python, C, and MySQL.
 
 ## 🚀 About Me
 
 * 🎓 3rd-year Software Engineering student.
 * 💻 Experienced in developing desktop applications with Java Swing, Python CustomTkinter, and MySQL.
-* 🌱 Continuously improving my knowledge of Data Structures, Algorithms, OOP, Database Systems, and Software Design.
-* 🔭 Interested in backend development, software architecture, and enterprise applications.
+* 🛠️ Working with NetBeans, PyCharm, VS Code, Git, and GitHub.
+* 🌱 Continuously improving my knowledge of Data Structures, Algorithms, Object-Oriented Programming, and Database Systems.
+* 🔭 Interested in backend development, software architecture, and database-driven applications.
 * 🚀 Passionate about transforming academic concepts into real-world software projects.
 
 ## 🛠️ Languages and Tools
@@ -19,6 +20,8 @@ I'm a Third-Year Software Engineering Student passionate about software developm
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="60" height="60" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="60" height="60" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="60" height="60" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" width="60" height="60" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netbeans/netbeans-original.svg" width="60" height="60" />
 </p>
 
 ## 📊 Featured Projects
