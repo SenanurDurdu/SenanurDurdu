@@ -1,15 +1,16 @@
 # Hi there, I'm Senanur Durdu! 👋
 
-I'm a Third-Year Software Engineering Student passionate about software development, data structures, algorithms, database systems, and backend technologies. I enjoy building structured, logic-driven software solutions using Java, Python, C, and MySQL.
+I'm a Third-Year Software Engineering Student passionate about software development, data structures, algorithms, database systems, and backend technologies. I enjoy building structured, logic-driven software solutions using Java, Python, C, C#, and .NET.
 
 ## 🚀 About Me
 
 * 🎓 3rd-year Software Engineering student.
 * 💻 Experienced in developing desktop applications with Java Swing, Python CustomTkinter, and MySQL.
-* 🛠️ Working with NetBeans, PyCharm, VS Code, Git, and GitHub.
-* 🌱 Continuously improving my knowledge of Data Structures, Algorithms, Object-Oriented Programming, and Database Systems.
-* 🔭 Interested in backend development, software architecture, and database-driven applications.
-* 🚀 Passionate about transforming academic concepts into real-world software projects.
+* 🌐 Developing backend applications with C#, .NET, ASP.NET Core, REST APIs, and SQL Server.
+* 🛠️ Working with Visual Studio, NetBeans, PyCharm, VS Code, Git, GitHub, Docker, and Postman.
+* 🌱 Continuously improving my knowledge of Data Structures, Algorithms, Object-Oriented Programming, Database Systems, and Software Architecture.
+* 🔭 Interested in backend development, software architecture, database-driven applications, caching, and containerization.
+* 🚀 Passionate about transforming academic concepts and real-world requirements into structured software projects.
 
 ## 🛠️ Languages and Tools
 
@@ -17,7 +18,13 @@ I'm a Third-Year Software Engineering Student passionate about software developm
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="60" height="60" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="60" height="60" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="60" height="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="60" height="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="60" height="60" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="60" height="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="60" height="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="60" height="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="60" height="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" width="60" height="60" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="60" height="60" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="60" height="60" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" width="60" height="60" />
@@ -25,6 +32,18 @@ I'm a Third-Year Software Engineering Student passionate about software developm
 </p>
 
 ## 📊 Featured Projects
+
+### 🏦 MiniBankAPI – Backend Banking API
+
+A backend banking application developed during my software architecture internship using C#, .NET, ASP.NET Core, and Microsoft SQL Server.
+
+The project follows a layered architecture with **Controller, Service, Repository, and DTO** layers and provides RESTful API endpoints for customer management and CRUD operations.
+
+The application also includes **Redis Distributed Cache** to reduce database load and improve response performance. **Serilog** was used for structured application logging, while **Docker and Docker Compose** were used to containerize and run the API and Redis services.
+
+The project was also used to study and apply **Kubernetes fundamentals**, including Pods, Nodes, Deployments, Services, Namespaces, replicas, persistent storage, Secrets, scaling, and self-healing.
+
+**Technologies:** C#, .NET, ASP.NET Core, REST API, Entity Framework Core, SQL Server, Redis, Docker, Docker Compose, Kubernetes, Serilog, Swagger, Postman, Nginx.
 
 ### 🔧 Professional Technical Service & Damage Repair Tracking System
 
