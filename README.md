@@ -31,6 +31,33 @@ I'm a Third-Year Software Engineering Student passionate about software developm
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netbeans/netbeans-original.svg" width="60" height="60" />
 </p>
 
+### 🧰 Development & API Tools
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg" width="60" height="60" />
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="60" height="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="60" height="60" />
+</p>
+
+<p align="center">
+  <b>Visual Studio</b>&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>Postman</b>&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>Redis / Redis Insight</b>
+</p>
+
+### 🗄️ Database Tools
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="60" height="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="60" height="60" />
+</p>
+
+<p align="center">
+  <b>Microsoft SQL Server</b>&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>SQL Server Management Studio (SSMS)</b>&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>MySQL</b>
+</p>
+
 ## 📊 Featured Projects
 
 ### 🏦 MiniBankAPI – Backend Banking API
@@ -41,9 +68,11 @@ The project follows a layered architecture with **Controller, Service, Repositor
 
 The application also includes **Redis Distributed Cache** to reduce database load and improve response performance. **Serilog** was used for structured application logging, while **Docker and Docker Compose** were used to containerize and run the API and Redis services.
 
+**Postman** and **Swagger/OpenAPI** were used to test and document REST API endpoints. **Redis Insight** was used to inspect and monitor cached data, while **SQL Server Management Studio (SSMS)** was used to manage and inspect the SQL Server database.
+
 The project was also used to study and apply **Kubernetes fundamentals**, including Pods, Nodes, Deployments, Services, Namespaces, replicas, persistent storage, Secrets, scaling, and self-healing.
 
-**Technologies:** C#, .NET, ASP.NET Core, REST API, Entity Framework Core, SQL Server, Redis, Docker, Docker Compose, Kubernetes, Serilog, Swagger, Postman, Nginx.
+**Technologies:** C#, .NET, ASP.NET Core, REST API, Entity Framework Core, SQL Server, SSMS, Redis, Redis Insight, Docker, Docker Compose, Kubernetes, Serilog, Swagger, Postman, Nginx.
 
 ### 🔧 Professional Technical Service & Damage Repair Tracking System
 
