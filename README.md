@@ -42,6 +42,7 @@ I'm a Third-Year Software Engineering Student passionate about software developm
   <b>SQL Server Management Studio (SSMS)</b>&nbsp;&nbsp;&nbsp;&nbsp;
   <b>MySQL</b>
 </p>📊 Featured Projects
+
 🏦 MiniBankAPI – Backend Banking API
 A backend banking application developed during my software architecture internship using C#, .NET, ASP.NET Core, and Microsoft SQL Server.
 
@@ -54,6 +55,7 @@ Postman and Swagger/OpenAPI were used to test and document REST API endpoints. R
 The project was also used to study and apply Kubernetes fundamentals, including Pods, Nodes, Deployments, Services, Namespaces, replicas, persistent storage, Secrets, scaling, and self-healing.
 
 Technologies: C#, .NET, ASP.NET Core, REST API, Entity Framework Core, SQL Server, SSMS, Redis, Redis Insight, Docker, Docker Compose, Kubernetes, Serilog, Swagger, Postman, Nginx.
+
 💳 Banking Management and Fraud Detection System
 A Python desktop application built as a team project to simulate banking operations. Users can manage customer records, bank accounts, and credit cards, as well as process and track transactions through a graphical dashboard.
 
@@ -62,16 +64,22 @@ The application monitors transactions for potentially suspicious activity, displ
 Technologies: Python, CustomTkinter, Tkinter, Microsoft SQL Server, PyODBC, Argon2.
 
 View the project on GitHub
+
 🔧 Professional Technical Service & Damage Repair Tracking System
 A comprehensive desktop application developed with Python, CustomTkinter, and MySQL for managing repair operations, appointments, payments, notifications, and role-based user access.
+
 🚗 Car Repair Tracking System
 A Java Swing and MySQL-based workshop management application implementing JDBC and DAO architecture for customer management, mechanic assignments, repair tracking, and invoice processing.
+
 🎬 Movie Recommendation System
 A recommendation engine developed in Java using Cosine Similarity, Max Heap, Linked Lists, and Hash Maps to generate personalized movie recommendations based on user preferences.
+
 🎮 Number Drop Game – Multi Linked List Implementation
 A Java-based puzzle game implementing a custom Multi-Linked List structure, recursive merge operations, pointer-based navigation, and Swing GUI visualization.
+
 ⚔️ Pokemon Battle Simulator
 A comprehensive C project demonstrating dynamic memory management, linked data structures, modular programming, and file operations.
+
 📫 Connect with Me
 <p align="center">
   <a href="https://www.linkedin.com/in/senanur-durdu-6ab01b373" target="_blank">
