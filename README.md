@@ -80,7 +80,7 @@ The project was also used to study and apply **Kubernetes fundamentals**, includ
 
 **Technologies:** C#, .NET, ASP.NET Core, REST API, Entity Framework Core, SQL Server, SSMS, Redis, Redis Insight, Docker, Docker Compose, Kubernetes, Serilog, Swagger, Postman, Nginx.
 
-### 💳 [Banking Management and Fraud Detection System](https://github.com/sevdezeynp/Banking-Management-and-Fraud-Detection-System)
+### 💳 Banking Management and Fraud Detection System
 
 A Python desktop application built as a team project to simulate banking operations. Users can manage **customer records, bank accounts, and credit cards** and process and track transactions through a graphical dashboard.
 
