@@ -88,6 +88,22 @@ The application monitors transactions for **potentially suspicious activity**, d
 
 **Technologies:** Python, CustomTkinter, Tkinter, Microsoft SQL Server, PyODBC, Argon2.
 
+### 🏦 BankAI – Intelligent Banking & Risk Analysis Platform
+
+An end-to-end machine learning project developed as a team to analyze credit risk and predict payment difficulties among loan applicants using the Home Credit Default Risk dataset, containing **307,511 application records**.
+
+The project covers **Data Cleaning, Exploratory Data Analysis (EDA), Data Preprocessing, Feature Engineering, Class Imbalance Management, Model Training, Hyperparameter Optimization, and Model Evaluation**.
+
+Multiple machine learning algorithms were investigated, including **Logistic Regression, Decision Tree, Random Forest, XGBoost, LightGBM, CatBoost, and Soft Voting Ensemble**, with 13 model configurations compared during the advanced evaluation stage.
+
+My primary responsibilities included **Advanced Model Training, Hyperparameter Tuning, Stratified Cross-Validation, Classification Threshold Optimization, Model Comparison, Final Model Selection, and Performance Evaluation**.
+
+**LightGBM** was selected as the final model based on the validation selection criteria, achieving **84.86% Accuracy, 42.80% Recall, and 0.7704 ROC-AUC** on the final recorded test evaluation.
+
+The project also investigates financial risk indicators, feature importance, and the trade-off between classification accuracy and minority-class detection through comprehensive statistical analysis and data visualizations.
+
+**Technologies:** Python, Jupyter Notebook, NumPy, Pandas, Matplotlib, Seaborn, SciPy, Scikit-learn, XGBoost, LightGBM, CatBoost, Joblib, PyCharm.
+
 ### 🔧 Professional Technical Service & Damage Repair Tracking System
 
 A comprehensive desktop application developed with Python, CustomTkinter, and MySQL for managing repair operations, appointments, payments, notifications, and role-based user access.
