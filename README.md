@@ -90,19 +90,11 @@ The application monitors transactions for **potentially suspicious activity**, d
 
 ### 🏦 BankAI – Intelligent Banking & Risk Analysis Platform
 
-An end-to-end machine learning project developed as a team to analyze credit risk and predict payment difficulties among loan applicants using the Home Credit Default Risk dataset, containing **307,511 application records**.
+A team-based machine learning project for credit risk prediction using **307,511 loan application records**. The project includes data cleaning, EDA, feature engineering, and comparison of 13 model configurations.
 
-The project covers **Data Cleaning, Exploratory Data Analysis (EDA), Data Preprocessing, Feature Engineering, Class Imbalance Management, Model Training, Hyperparameter Optimization, and Model Evaluation**.
+My responsibilities included **model training, hyperparameter tuning, threshold optimization, and final model evaluation**. LightGBM was selected as the final model, achieving **84.86% accuracy and 0.7704 ROC-AUC**.
 
-Multiple machine learning algorithms were investigated, including **Logistic Regression, Decision Tree, Random Forest, XGBoost, LightGBM, CatBoost, and Soft Voting Ensemble**, with 13 model configurations compared during the advanced evaluation stage.
-
-My primary responsibilities included **Advanced Model Training, Hyperparameter Tuning, Stratified Cross-Validation, Classification Threshold Optimization, Model Comparison, Final Model Selection, and Performance Evaluation**.
-
-**LightGBM** was selected as the final model based on the validation selection criteria, achieving **84.86% Accuracy, 42.80% Recall, and 0.7704 ROC-AUC** on the final recorded test evaluation.
-
-The project also investigates financial risk indicators, feature importance, and the trade-off between classification accuracy and minority-class detection through comprehensive statistical analysis and data visualizations.
-
-**Technologies:** Python, Jupyter Notebook, NumPy, Pandas, Matplotlib, Seaborn, SciPy, Scikit-learn, XGBoost, LightGBM, CatBoost, Joblib, PyCharm.
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, XGBoost, LightGBM, CatBoost, Matplotlib, Seaborn, Jupyter Notebook.
 
 ### 🔧 Professional Technical Service & Damage Repair Tracking System
 
